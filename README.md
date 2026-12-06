@@ -23,6 +23,6 @@ The scientific article pages load MathJax from jsDelivr when the browser has net
 - `foundations/` — Scientific Foundations overview and eight preserved scientific articles.
 - `research/` — Ongoing Research overview and empty state until articles are approved.
 - `includes/` — Shared configuration, navigation, foundation navigation, header and footer.
-- `assets/` — Site CSS, JavaScript and favicon.
+- `assets/` — Site CSS and JavaScript.
 
 The site is intended to be uploaded to the hosting account's document root so that root-relative URLs resolve correctly.

@@ -18,7 +18,6 @@ $navigationItems = [
 <header class="site-header">
     <div class="container site-header__inner">
         <a class="site-brand" href="<?= site_path('index.php') ?>" aria-label="Microstate Engineering home">
-            <span class="site-brand__mark" aria-hidden="true"><span></span></span>
             <span class="site-brand__text">
                 <span class="site-brand__name">Microstate Engineering</span>
                 <span class="site-brand__descriptor">A research concept in formation</span>

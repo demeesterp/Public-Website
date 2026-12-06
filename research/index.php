@@ -35,6 +35,18 @@ require __DIR__ . '/../includes/navigation.php';
                         <a class="text-link" href="<?= site_path('research/rnase-t1-quantum-chemistry.php') ?>">Read the research summary</a>
                     </div>
                 </article>
+
+                <article class="research-entry">
+                    <div class="research-entry__meta">
+                        <time>Current</time>
+                        <span>Research infrastructure</span>
+                    </div>
+                    <div>
+                        <h2><a href="<?= site_path('research/computational-research-environment.php') ?>">Developing a computational research environment for Microstate Engineering</a></h2>
+                        <p>An overview of the software environment for defining molecular models, running quantum chemical workflows, extracting structured results and exploring electronic structure interactively.</p>
+                        <a class="text-link" href="<?= site_path('research/computational-research-environment.php') ?>">Read the research article</a>
+                    </div>
+                </article>
             </div>
         </div>
     </section>

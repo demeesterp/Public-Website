@@ -19,7 +19,6 @@ $canonicalPath = parse_url((string) ($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PA
     <meta name="description" content="<?= e($pageDescription) ?>">
     <link rel="canonical" href="<?= e($canonicalPath) ?>">
     <title><?= e($pageTitle) ?> · <?= e($siteName) ?></title>
-    <link rel="icon" type="image/svg+xml" href="<?= site_path('assets/images/favicon.svg') ?>">
     <link rel="stylesheet" href="<?= site_path('assets/css/site.css') ?>">
 <?php if ($hasMath): ?>
     <script>

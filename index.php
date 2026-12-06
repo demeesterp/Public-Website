@@ -21,21 +21,6 @@ require __DIR__ . '/includes/navigation.php';
                     <a class="hero__link" href="<?= site_path('foundations/index.php') ?>">Explore the scientific foundations</a>
                 </div>
             </div>
-
-            <div class="state-map" aria-label="Conceptual map showing states, interactions and transitions">
-                <div class="state-map__grid" aria-hidden="true"></div>
-                <span class="state-map__orbit" aria-hidden="true"></span>
-                <span class="state-map__orbit" aria-hidden="true"></span>
-                <span class="state-map__orbit" aria-hidden="true"></span>
-                <span class="state-map__node state-map__node--center" aria-hidden="true"></span>
-                <span class="state-map__node state-map__node--one" aria-hidden="true"></span>
-                <span class="state-map__node state-map__node--two" aria-hidden="true"></span>
-                <span class="state-map__node state-map__node--three" aria-hidden="true"></span>
-                <span class="state-map__node state-map__node--four" aria-hidden="true"></span>
-                <span class="state-map__label state-map__label--top">Accessible states</span>
-                <span class="state-map__label state-map__label--bottom">Interactions · transitions</span>
-                <p class="state-map__caption">The central question: can changing constraints reshape the distributional regime of a system without prescribing a target trajectory?</p>
-            </div>
         </div>
     </section>
 
