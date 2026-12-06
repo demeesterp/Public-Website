@@ -23,10 +23,18 @@ require __DIR__ . '/../includes/navigation.php';
                 <p>Future articles may contain research questions, working hypotheses, scientific reasoning, computational experiments, research results and observations, research methods, scientific software developments and open questions.</p>
             </div>
 
-            <div class="research-empty">
-                <span class="research-empty__mark" aria-hidden="true">R</span>
-                <h2>No research articles have been approved for publication yet.</h2>
-                <p>The research overview will present published entries chronologically, with the most recent articles first. New articles will be added as the project develops and the scientific text is ready for review.</p>
+            <div class="research-list" aria-label="Published research summaries">
+                <article class="research-entry">
+                    <div class="research-entry__meta">
+                        <time datetime="2001">2001</time>
+                        <span>Research summary</span>
+                    </div>
+                    <div>
+                        <h2><a href="<?= site_path('research/rnase-t1-quantum-chemistry.php') ?>">Quantum chemical reactivity indexes and the RNase T1 reaction mechanism</a></h2>
+                        <p>A summary of a study using natural bond orbital analysis, Mulliken populations and condensed Fukui functions to investigate how RNase T1 reshapes the electronic environment around a phosphate substrate.</p>
+                        <a class="text-link" href="<?= site_path('research/rnase-t1-quantum-chemistry.php') ?>">Read the research summary</a>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
