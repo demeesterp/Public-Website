@@ -24,5 +24,6 @@ The scientific article pages load MathJax from jsDelivr when the browser has net
 - `research/` — Ongoing Research overview and empty state until articles are approved.
 - `includes/` — Shared configuration, navigation, foundation navigation, header and footer.
 - `assets/` — Site CSS and JavaScript.
+- `robots.txt` and `sitemap.xml` — Crawl guidance and canonical URL discovery for search engines.
 
 The site is intended to be uploaded to the hosting account's document root so that root-relative URLs resolve correctly.
